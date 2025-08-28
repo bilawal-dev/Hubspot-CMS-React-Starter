@@ -1,0 +1,12 @@
+defaultPortal: hubspot-cms-react-starter
+portals:
+  - name: hubspot-cms-react-starter
+    portalId: YOUR_PORTAL_ID
+    authType: personalaccesskey
+    auth:
+      tokenInfo:
+        accessToken: YOUR_ACCESS_TOKEN
+        expiresAt: 'YYYY-MM-DDTHH:MM:SS.sssZ'
+    accountType: DEVELOPER_TEST
+    personalAccessKey: YOUR_PERSONAL_ACCESS_KEY
+    parentAccountId: YOUR_PARENT_ACCOUNT_ID

@@ -1,0 +1,22 @@
+{
+  "css_assets": [
+    {
+      "path": "../../main.css"
+    }
+  ],
+  "external_js": [],
+  "global": false,
+  "help_text": "",
+  "host_template_types": ["PAGE"],
+  "icon": "hubspot-cms-react-starter",
+  "js_assets": [
+    {
+      "path": "../../main.js"
+    }
+  ],
+  "label": "hubspot-cms-react-starter",
+  "other_assets": [],
+  "smart_type": "NOT_SMART",
+  "tags": [],
+  "is_available_for_new_content": true
+}
